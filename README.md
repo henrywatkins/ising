@@ -68,8 +68,6 @@ After installation, you can use the `ising` command or run the module directly:
 # Using installed command
 ising --help
 
-# Or run the module directly
-python -m ising.main --help
 ```
 
 ### Basic Examples
